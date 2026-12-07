@@ -1,37 +1,83 @@
-Internship Selection Prediction Using Machine Learning
+# Internship Selection Prediction Using Machine Learning
 
-1. Introduction
+## Project Description
 
-Internship Selection Prediction is a Machine Learning project that predicts whether a student is likely to be selected for an internship based on their academic and skill-related details.
+This project focuses on predicting student internship selection using Machine Learning techniques. A Random Forest Classifier is used to predict whether a student will be selected for an internship based on academic performance, technical skills, projects, communication skills, and interview scores.
 
-2. Objective
+The project uses a trained machine learning model and StandardScaler to preprocess input data before making predictions. A Streamlit web application provides a user-friendly interface to enter student details and predict internship selection.
 
-The main objective is to help students understand the factors that influence internship selection.
-
-3. Technologies Used
+## Technologies Used
 
 - Python
 - Machine Learning
-- Pandas
-- NumPy
+- Random Forest Classifier
 - Scikit-learn
+- NumPy
+- Streamlit
+- Pickle
 
-4. Algorithm
+## Project Files
 
-Machine Learning Classification Algorithm.
+- `App.py` – Streamlit application for entering student details and predicting internship selection.
+- `New_RFmodel.pkl` – Trained Random Forest Classification Model.
+- `New_scaler.pkl` – StandardScaler used for feature scaling.
+- `requirements.txt` – Required Python libraries.
+- `README.md` – Project documentation.
 
-5. Project Files
+## Input Features
 
-- app.py
+The model uses 20 input features:
 
-6. Working Process
+1. Student ID
+2. CGPA
+3. Skills Score
+4. Projects Count
+5. Internships Done
+6. Communication Score
+7. Aptitude Score
+8. Coding Test Score
+9. Resume Score
+10. Extracurricular Activities
+11. Hackathons Participated
+12. Certifications Count
+13. LinkedIn Activity Score
+14. GitHub Score
+15. Soft Skills Score
+16. Interview Score
+17. Consistency Score
+18. Backlogs
+19. Placement Training
+20. College Tier
 
-1. Enter student details.
-2. Process the input data.
-3. Apply the trained ML model.
-4. Predict the internship selection result.
-5. Display the prediction.
+## Machine Learning Algorithm
 
-7. Conclusion
+Random Forest Classifier is used to predict internship selection.
 
-This project demonstrates how Machine Learning can be used to predict internship selection based on student-related features.
+StandardScaler is applied to scale the input features before passing them to the trained model.
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+## How to Run
+
+Run the Streamlit application:
+
+```bash
+streamlit run App.py
+```
+
+## Prediction
+
+The application predicts whether a student is selected or not selected for an internship based on the entered details.
+
+- Selected: Displays a congratulations message.
+- Not Selected: Displays a not selected message.
+
+## Conclusion
+
+This project demonstrates how Machine Learning can be used to predict internship selection based on student academic performance, technical skills, and other important factors.
